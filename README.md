@@ -1,5 +1,5 @@
-# La Panoplie — site racine
+# La Panoplie — annuaire et site
 
-Ce dépôt sert le site de l'annuaire à la racine : [la-panoplie.github.io](https://la-panoplie.github.io/).
+Ce dépôt est le cœur de **La Panoplie** : l'annuaire des outils d'assistance numérique et son site statique, servi à la racine : [la-panoplie.github.io](https://la-panoplie.github.io/).
 
-C'est une **copie statique** de `index.html`, `assets/` et `data/` issue du dépôt canonique [La-panoplie/annuaire](https://github.com/La-panoplie/annuaire) (voir ADR-009 dans son `docs/decisions.md`). Toute modification du site ou des données se fait d'abord dans `annuaire`, puis est resynchronisée ici.
+Ancien dépôt `La-panoplie/annuaire` fusionné ici (voir ADR-010 dans `docs/decisions.md`). Toute modification du site ou des données se fait directement dans ce dépôt — plus de resynchronisation.
