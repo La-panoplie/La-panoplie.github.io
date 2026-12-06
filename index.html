@@ -5,19 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Panoplie — outils d'assistance libres et multi-OS</title>
 <meta name="description" content="L'annuaire vivant des outils numériques d'assistance : filtres par handicap, besoin, système et licence, et matrice des manques à combler.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e4f'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#2D5770">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip-link" href="#grid">Aller au contenu principal</a>
 <header>
-  <h1>La Panoplie</h1>
-  <p class="tagline">Des outils numériques libres et multi-OS pour les personnes en situation de handicap, leurs familles et les professionnels.</p>
-  <button type="button" id="filters-toggle" aria-expanded="false" aria-controls="filters-panel">
-    <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
-    <span>Filtres</span>
-  </button>
+  <div class="header-inner">
+    <div class="brand">
+      <img class="logo" src="assets/logo.png" alt="" width="64" height="64">
+      <div class="brand-text">
+        <h1>La Panoplie</h1>
+        <p class="tagline">Des outils numériques libres et multi-OS pour les personnes en situation de handicap, leurs familles et les professionnels.</p>
+      </div>
+    </div>
+    <button type="button" id="filters-toggle" aria-expanded="false" aria-controls="filters-panel">
+      <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>Filtres</span>
+    </button>
+  </div>
 </header>
+<div class="geo-band" aria-hidden="true"></div>
 <div id="filters-panel">
   <form id="filters" role="search" aria-label="Filtrer les outils">
     <label for="q">Recherche <input type="search" id="q" placeholder="Nom, mot-clé..." autocomplete="off"></label>
@@ -59,6 +71,7 @@
 </div>
 <p id="count" aria-live="polite"></p>
 <main id="grid" tabindex="-1" aria-busy="true"><p>Chargement des fiches...</p><noscript><p>L'annuaire a besoin de JavaScript pour charger les fiches depuis <code>data/tools.json</code>. Activez JavaScript pour consulter la liste des outils.</p></noscript></main>
+<div class="geo-band" aria-hidden="true"></div>
 <footer>
   <p>Un outil manque ? Une case vide de la matrice vous intrigue ? Ouvrez une issue sur <a href="https://github.com/La-panoplie/annuaire/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
   <p>Deux outils qui répondent au même besoin sont des alternatives : le filtre « Besoin » les affiche ensemble.</p>
