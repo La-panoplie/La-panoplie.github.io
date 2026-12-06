@@ -59,9 +59,3 @@
 **Décision.** Le dépôt `annuaire` est fusionné dans `La-panoplie.github.io`, qui devient la source canonique unique : données (`data/`), site (`index.html`, `assets/`), documentation (`docs/`, `CONTRIBUTING.md`, `AGENTS.md`) et modèles d'issues (`.github/ISSUE_TEMPLATE/`). Le site est servi à la racine `https://la-panoplie.github.io/`. Cette décision annule ADR-009 (plus de copie statique à resynchroniser).
 
 **Conséquences.** Toute modification du site ou des données se fait directement ici. Les issues ouvertes sur l'ancien dépôt `annuaire` ne sont pas transférées automatiquement : les déplacer ou les recreuser ici avant son archivage.
-
-## ADR-011 — Nouvelle UI d'accueil appliquée depuis la maquette Figma
-
-**Décision.** La page d'accueil du site applique la nouvelle UI conçue dans le fichier Figma « La Panoplie — Nouvelle UI (Charte graphique & Accessibilité) » : bandeau hero Bleu Indigo (titre, accroche, CTA « Découvrir les outils » ancré sur la grille + « Nous contacter » vers les issues), puis une section « Nos engagements » (Accessibilité, Open-source, Multi-OS) en cartes, avant les filtres et l'annuaire inchangés. Les règles d'accessibilité de la maquette sont appliquées : un seul H1, lien d'évitement, focus visible 3 px, cibles ≥ 44 px (boutons 48 px), contrastes AA (blanc/indigo ≈ 8,6:1, indigo/jaune ≈ 6,6:1), `prefers-reduced-motion` respecté, icônes décoratives en `aria-hidden`.
-
-**Conséquences.** Toute évolution de la page d'accueil part de cette maquette Figma ; si la palette évolue, les ratios de contraste sont à recalculer. Chaque écran modifié doit être testé au clavier seul et, si possible, avec un lecteur d'écran, en clair comme en sombre et à 390 px (comme ADR-007).
